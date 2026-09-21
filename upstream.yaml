@@ -3,7 +3,7 @@ upstream:
   type: "standalone"
   repo: https://github.com/vyges/pwm-controller
   branch: main
-  commit: 73891f212c86270b907dd38e926e18fdd32b79a2
+  commit: 41e1ec9a8f34f010752d69621e822b7347f75c6b
 import:
   rtl:
     - path: "rtl"
@@ -15,5 +15,4 @@ import:
 license:
   spdx: Apache-2.0
   file: LICENSE
-
 metadata_locked: true
